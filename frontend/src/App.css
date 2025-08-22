@@ -1,0 +1,7 @@
+.home-image{
+  width:fit-content;
+  height: fit-content;
+}
+nav form{
+  z-index: 100000;
+}

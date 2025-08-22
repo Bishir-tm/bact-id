@@ -1,0 +1,1089 @@
+[
+    {
+      "name": "Acinetobacter sp.",
+      "image": "Acinetobacter.png",
+      "description": "Acinetobacter belong to the class gammaproteobacteria, it is a genus of gram-negative, aerobic, non-motile, bacteria that is commonly found in the soil and water. Some strains of Acinetobacter can cause infections in humans, especially in people with weakened immune systems or those who have been hospitalized.",
+      "features": [
+        "Ability to survive in diverse environments, including on surfaces and within biofilms.",
+        "Resistance to multiple antibiotics."
+      ],
+      "economic_medical_importance": "Some strains of Acinetobacter can contaminate food and water, leading to outbreaks of illness. Some strains of Acinetobacter have gained attention as multidrug-resistant pathogens, causing healthcare-associated infections like pneumonia, bloodstream infections, and urinary tract infections. Acinetobacter infections can be difficult to treat because the bacteria are often resistant to many antibiotics. In Nigeria, it has been reported to be involved in phosphate solubilisation (Osuyi et al., 2023).",
+      "disease_caused": "Pneumonia, wound infections, and bloodstream infections.",
+      "host_name": "Acinetobacter can infect a wide range of hosts including: humans, animals, and plants.",
+      "mode_of_transmission": "Person-to-person contact, exposure to contaminated surfaces or objects, and inhalation of contaminated aerosols."
+    },
+    {
+      "name": "Acinetobacter lwoffii",
+      "image": "Acinetobacter lwoffii.png",
+      "description": "Acinetobacter Lwoffii is among the species of Acinetobacter genus that is commonly found in soil and water.",
+      "features": [
+        "Resistance to antibiotics"
+      ],
+      "economic_medical_importance": "Acinetobacter Lwoffii can cause infections in humans, particularly in intensive care unit (ICU) settings. It has been associated with hospital-acquired infections and can exhibit resistance to multiple antibiotics. In Nigeria, it had been reported to contaminate watermelon (Raufu et al., 2023)",
+      "disease_caused": "Pneumonia, bloodstream infections, and wound infections.",
+      "host_name": "Humans, animals and plants",
+      "mode_of_transmission": "Contaminated surfaces, medical equipment, and person-to-person contact."
+    },
+    {
+      "name": "Aeromonas spp.",
+      "image": "Aeromonas spp.jpeg",
+      "description": "Aeromonas is a genus of gram-negative bacteria that is commonly found in fresh water and marine environments.",
+      "features": [
+        "Aeromonas exhibits various virulence factors, such as producing toxins and enzymes that enable it to colonize and infect its hosts."
+      ],
+      "economic_medical_importance": "Some strains of Aeromonas can contaminate fish and seafood, leading to outbreaks of illness. Certain species within the Aeromonas genus can cause infections in humans, particularly those with compromised immune systems or exposure to contaminated water. Aeromonas infections can cause a variety of illnesses in humans, including wound infections, gastroenteritis, and septicemia. In Nigeria, it had been reported to contaminate water (Mohammed et al., 2023)",
+      "disease_caused": "Gastroenteritis, wound infections, and septicemia.",
+      "host_name": "Humans, fish, and other aquatic animals.",
+      "mode_of_transmission": "Consumption of contaminated food or water, exposure to contaminated surfaces or objects, and inhalation of contaminated aerosols."
+    },
+    {
+      "name": "Alcaligenes",
+      "image": "Alcaligenes.png",
+      "description": "Alcaligenes is a genus of Gram-negative bacteria widely distributed in the environment, including soil, water, and plants.",
+      "features": [
+        "Some species of Alcaligenes possess metabolic capabilities that contribute to their role in bioremediation."
+      ],
+      "economic_medical_importance": "Alcaligenes species have both beneficial and pathogenic associations. Some strains have been found to degrade pollutants, while opportunistic pathogens can cause infections in humans, particularly in immunocompromised individuals.  In Nigeria, they had been reported to contaminated groundnut paste (Onuoha et al., 2023).",
+      "disease_caused": "Alcaligenes infections in humans can manifest as respiratory tract infections, urinary tract infections, or bloodstream infections, although they are relatively rare.",
+      "host_name": "Humans, animals, and plants.",
+      "mode_of_transmission": "Person-to-person contact, exposure to contaminated surfaces or objects, and inhalation of contaminated aerosols."
+    },
+    {
+      "name": "Alcaligenes faecalis",
+      "image": "Alcaligenes faecalis.png",
+      "description": "Alcaligenes faecalis is a gram-negative, non-spore-forming bacterium commonly found in soil, water, and various clinical settings.",
+      "features": [
+        "Alcaligenes faecalis is known for being motile, oxidase-positive, and capable of utilizing a wide range of organic compounds as energy sources."
+      ],
+      "economic_medical_importance": "While Alcaligenes faecalis is generally considered non-pathogenic, it can cause opportunistic infections in immunocompromised individuals. In Nigeria, it had been reported to contaminate drinking water (Mohammed et al., 2023).",
+      "disease_caused": "Pneumonia, wound infections, and bloodstream infections",
+      "host_name": "Alcaligenes faecalis can be found in various environments, including soil, water, clinical settings and in the body of human and animals. It does not have a specific host organism.",
+      "mode_of_transmission": "Alcaligenes faecalis is primarily transmitted through direct contact with contaminated sources, such as soil or water, or through healthcare-associated exposure."
+    },
+    {
+      "name": "Arthrobacter sp.",
+      "image": "Arthrobacter sp.png",
+      "description": "Arthrobacter sp. is a genus of gram-positive, non-motile bacteria commonly found in soil, freshwater, and marine environments. It displays a rod-shaped morphology. The genus Arthrobacter sp. contains aerobic, catalase-positive rods with respiratory metabolism. Their most distinctive feature is a rod-coccus growth cycle. When in exponential phase, these bacteria are irregular, branched rods that undergo snapping division. As they enter stationary phase, the cells change to a coccoid form. Upon transfer to fresh odium, the coccoid cells differentiate to form actively growing rods. Although arthrobacters often are isolated from fish, sewage, and plant surfaces, their most important habitat is the soil, where they constitute a significant component of the culturable microbial community. They are well adapted to this niche they are resistant to desiccation and nutrient deprivation, even though they do not form spores.",
+      "features": [
+        "Arthrobacter have red-coccus growth circle, metabolism respiratory, catalase positive, mainly in soil.",
+        "Arthrobacter sp. is characterized by its ability to withstand harsh environmental conditions, including temperature and nutrient limitations. It also exhibits diverse metabolic capabilities, contributing to its role in bioremediation processes."
+      ],
+      "economic_medical_importance": "Arthrobacter sp. has economic importance in agriculture and bioremediation due to its ability to degrade various organic compounds in soil and water. It also plays a role in nitrogen cycling. In Nigeria, it had been reported to utilize pesticides (Tere et al., 2023).",
+      "disease_caused": "Arthrobacter sp. is generally considered non-pathogenic to humans and animals and does not cause specific diseases.",
+      "host_name": "No specific host organism and can be found in various environments, including soil, freshwater, and marine habitats.",
+      "mode_of_transmission": "Arthrobacter sp. is primarily transmitted through environmental exposure, such as soil or water contaminated with the bacteria."
+    },
+    {
+      "name": "Azotobacter sp.",
+      "image": "Azotobacter sp.jpg",
+      "description": "Azotobacter belong to the class gammaproteobacteria, it is a genus of free-living, gram-negative bacteria known for their ability to fix atmospheric nitrogen into a usable form for plants. The genus Azotobacter also is in the family Pseudomonaceae. These bacteria are ovoid, 1.5 to 2.0 um in diameter, and may be motile by peritrichous flagella.",
+      "features": [
+        "Azotobacter produces large quantities of extracellular polysaccharides, which enable it to form thick-walled cysts, resistant to environmental conditions.",
+        "It has the ability to fix nitrogen and release plant growth-promoting substances.",
+        "It has ovoid cells.",
+        "It is pleomorphic.",
+        "Peritrichous flagella/nonmotile.",
+        "It is aerobic.",
+        "It can form cysts."
+      ],
+      "economic_medical_importance": "Azotobacter has significant economic importance in agriculture since it contributes to soil fertility by providing a natural source of nitrogen for plants. It produces biopolymers and enzymes that have industrial applications. In Nigeria, it had been reported to produce biosurfactants (Nwachi et al., 2023).",
+      "disease_caused": "Azotobacter is not known to cause diseases in humans or animals.",
+      "host_name": "Azotobacter can be found in soil, freshwater, and marine environments and has a symbiotic relationship with certain plants that allow it to colonize the rhizosphere.",
+      "mode_of_transmission": "Azotobacter is naturally present in soil and water, and its transmission occurs through environmental exposure."
+    },
+    {
+      "name": "Bacillus thuringiensis",
+      "image": "Bacillus thuringiensis.png",
+      "description": "Bacillus thuringiensis is a gram-positive, spore-forming bacterium commonly found in soil, plant surfaces, and insect cadavers.",
+      "features": [
+        "B. thuringiensis has an ability to produce parasporal crystal proteins that are toxic to specific insects but harmless to other organisms, including humans.",
+        "B. thuringiensis parasporal body contains protein toxins that kill over 100 species of moths when activated in the alkaline gut of caterpillars thereby destroying the epithelium."
+      ],
+      "economic_medical_importance": "B. thuringiensis has enormous economic importance as a biological pesticide. It produces crystal proteins called Bt toxins that are toxic to a wide range of insect pests, making it valuable in agricultural practices. In Nigeria, it had been reported to contaminate the foods of school children (Ayilara et al., 2023).",
+      "disease_caused": "B. thuringiensis causes diseases in susceptible insect larvae, leading to their death.",
+      "host_name": "B. thuringiensis can be found in soil, plants, and the digestive tracts of insects, where it causes diseases in susceptible species.",
+      "mode_of_transmission": "B. thuringiensis is transmitted through the ingestion of spores or toxin-containing crystals by susceptible insect larvae."
+    },
+    {
+      "name": "Bacillus cereus",
+      "image": "Bacillus cereus.png",
+      "description": "Bacillus cereus is a gram-positive, spore-forming bacterium commonly found in soil, dust, and various food sources.",
+      "features": [
+        "B. cereus is known for its ability to produce heat-stable toxins that cause food poisoning symptoms.",
+        "It forms endospores, allowing it to survive harsh conditions and resist disinfection measures."
+      ],
+      "economic_medical_importance": "B. cereus has economic importance in the food industry, where it can cause food spoilage and foodborne illnesses if proper food handling practices are not followed. In terms of medical importance, it is known to cause opportunistic infections, including various types of food poisoning. Several species are used as insecticides. In Nigeria, it had been reported to contaminate the foods of school children (Ayilara et al., 2023). It had also been reported to degrade hydrocarbons/anthracene and also produce polyhydroxyalkanoate (Akinwumi et al., 2023).",
+      "disease_caused": "B. cereus causes two types of food poisoning: emetic (causing vomiting) and diarrheal. It can also cause localized infections and systemic infections in immunocompromised individuals.",
+      "host_name": "B. cereus has a broad host range and can be found in soil, dust, and various food sources.",
+      "mode_of_transmission": "B. cereus is primarily transmitted through the ingestion of contaminated food or water."
+    },
+    {
+      "name": "Bacillus pumilus",
+      "image": "Bacillus pumilus.jpeg",
+      "description": "Bacillus pumilus is a gram-positive, endospore-forming bacterium commonly found in soil, air, and various environments.",
+      "features": [
+        "B. pumilus is characterized by its ability to form resistant endospores, which enable survival in harsh conditions.",
+        "It also produces a range of extracellular enzymes, including proteases and amylases, which have industrial applications."
+      ],
+      "economic_medical_importance": "B. pumilus has limited economic importance but is known for its ability to produce extracellular enzymes that have industrial applications. It is not usually associated with significant medical importance. In Nigeria, it had been isolated from soft cheese ‘wara’ (Ahmed et al., 2023).",
+      "disease_caused": "B. pumilus is generally considered non-pathogenic to humans and animals and does not cause specific diseases.",
+      "host_name": "B. pumilus can be found in soil, air, water, and various environments.",
+      "mode_of_transmission": "B. pumilus is transmitted through environmental exposure, such as contact with soil or air contaminated with the bacteria."
+    },
+    {
+    "name": "Bacillus subtilis",
+    "image": "Bacillus subtilis.jpg",
+    "description": "Bacillus subtilis is a Gram-positive, rod-shaped bacterium. It is a facultative anaerobe that can use nitrate as a terminal electron acceptor or perform mixed acid fermentation with lactate, acetate, and acetoin as major end products.",
+    "features": [
+        "Ability to form spores, which are highly resistant to environmental stressors.",
+        "Bacillus subtilis develops biofilms made up of vegetative cells at the base and differentiated structures containing spores at the tip."
+    ],
+    "economic_medical_importance": "Bacillus subtilis is widely used in biotechnology and industrial applications for enzyme production, protein expression, and as a probiotic. It has potential therapeutic applications. In Nigeria, it has been used in the bioleaching of metals from computer circuit boards (Ayika & James, 2023); and has been reported to contaminate ‘wara’ (Ahmed et al., 2023); and farmers/feeders in veterinary farms (Nwosu et al., 2023). A strain isolated from iru has also been used for probiotic functions (Adewumi, 2023); a strain from animal waste was reported to degrade lignin (Auwalu et al., 2023); Wamedo et al. (2023) reported it to be hydrocarbon utilizing, and Abioye et al. (2023) related this property to the presence of lipase, while Ogunsola et al. (2023) reported its biocontrol properties against fungal pathogens.",
+    "disease_caused": "Bacillus subtilis is generally considered non-pathogenic and rarely causes infections in healthy individuals.",
+    "host_name": "No specific host for this bacteria",
+    "mode_of_transmission": "Primarily through ingestion or inhalation of spores from contaminated sources."
+    },
+    {
+    "name": "Bacillus anthracis",
+    "image": "Bacillus anthracis.jpeg",
+    "description": "Bacillus anthracis is a Gram-positive, spore-forming bacterium responsible for causing anthrax.",
+    "features": [
+        "Produces highly resistant spores and possesses a protein capsule that contributes to its virulence."
+    ],
+    "economic_medical_importance": "It is of significant concern due to its potential use as a bioterrorism agent. Also important in veterinary medicine due to its impact on livestock. In Nigeria, it is important because of the recent anthrax outbreak (NCDC, 2023).",
+    "disease_caused": "Anthrax, a potentially fatal disease in humans and animals.",
+    "host_name": "Primarily affects herbivorous animals, including livestock. It can also infect humans.",
+    "mode_of_transmission": "Contact with contaminated animal products, inhalation of spores, or ingestion."
+    },
+    {
+    "name": "Bacillus sp",
+    "image": "Bacillus sp.png",
+    "description": "The genus Bacillus includes a diverse group of Gram-positive, rod-shaped bacteria that form spores.",
+    "features": [
+        "Wide-ranging metabolic capabilities and spore-forming ability.",
+        "Aerobic or facultative.",
+        "Catalase positive.",
+        "Chemoorganotrophic."
+    ],
+    "economic_medical_importance": "Several species are used as insecticides. Food poisoning. Some Bacillus species are utilized in industrial processes, enzyme production, and as probiotics. Others can cause infections in immunocompromised individuals. In Nigeria, it had been reported to contaminate 'wara' (Ahmed et al., 2023), ice-lolly (Egwuwatu & Oluwalenke, 2023), sachet (Raji et al., 2023) and tap (Mohammed et al., 2023; John et al., 2023) waters, mint and lettuce leaves (Adamu-Governor et al., 2023), avocado (Kolade et al., 2023), human hair (Obuekwe & Odemwingie, 2023) and toilet door handles (Nwiyi & Boluwatife, 2023). Isolates from dump sites also have cellulolytic properties (Ojo-Omoniyi et al., 2023), those from waste oil can produce biosurfactants (Nwachi et al., 2023) and the bacterium had also been isolated from stone-mining sites (Oladipo, 2023); and had been reported to have pesticide-degradation abilities (Teke et al., 2023).",
+    "disease_caused": "Various infections depending on the specific species, ranging from mild to severe.",
+    "host_name": "Various environments including soil, water, and the gastrointestinal tract of animals and humans.",
+    "mode_of_transmission": "Depends on the specific species and associated diseases."
+    },
+    {
+    "name": "Bacillus velezensis",
+    "image": "Bacillus_velezensis.png",
+    "description": "Bacillus velezensis is a Gram-positive bacterium within the Bacillus genus.",
+    "features": [
+        "Spore-forming, meaning it produces spores that allow it to survive in harsh conditions.",
+        "It can tolerate a wide range of temperatures and pH levels.",
+        "It has the ability to produce antimicrobial compounds that can inhibit the growth of several plant pathogens."
+    ],
+    "economic_medical_importance": "In Nigeria, it had been reported to remove heavy metals from water through rhamnolipid biosurfactant elaboration (Aliyu et al., 2023).",
+    "disease_caused": "No specific diseases associated with this species.",
+    "host_name": "It primarily colonizes the rhizosphere and plant roots.",
+    "mode_of_transmission": "Environmental exposure, likely through contact with contaminated soil or materials."
+    },
+    {
+    "name": "Bordetella pertussis",
+    "image": "Bordetella pertussis.jpeg",
+    "description": "Bordetella pertussis is a Gram-negative bacterium responsible for causing whooping cough (pertussis).",
+    "features": [
+        "It is a closely related species that cause the disease pertussis.",
+        "It produces toxins that contribute to the severity of the disease.",
+        "It is a non-motile and encapsulated species."
+    ],
+    "economic_medical_importance": "A significant cause of respiratory infections, especially in infants and young children. In Nigeria, Katsina state, it is reported to be used for heavy metals (Copper, Lead, and Nickel Cadmium) removal (Aliyu et al., 2023).",
+    "disease_caused": "Pertussis (whooping cough), characterized by severe coughing fits.",
+    "host_name": "Humans",
+    "mode_of_transmission": "Respiratory droplets from infected individuals"
+    },
+    {
+    "name": "Brucella (haemotophilia)",
+    "image": "Brucella.png",
+    "description": "Brucella species are small, Gram-negative, facultative intracellular bacteria that cause brucellosis, a zoonotic infection.",
+    "features": [
+        "Intracellular pathogens with a preference for infecting macrophages and causing chronic infections."
+    ],
+    "economic_medical_importance": "Brucellosis affects livestock and humans, leading to significant economic losses and health implications. In Nigeria, Brucella isolates from rhizospheric soils had been reported to solubilize phosphate (Osuyi et al., 2023).",
+    "disease_caused": "Brucellosis, a febrile illness with symptoms like fever, malaise, and muscle pain.",
+    "host_name": "Livestock animals (cattle, goats, sheep) and humans.",
+    "mode_of_transmission": "Direct contact with infected animals, consumption of contaminated dairy products, and inhalation of contaminated aerosols."
+    },
+    {
+    "name": "Citrobacter sp",
+    "image": "Citrobacter sp.png",
+    "description": "Citrobacter is a genus of Gram-negative bacteria commonly found in water, soil, and the human digestive tract.",
+    "features": [
+        "Opportunistic pathogens that can cause infections, especially in immunocompromised individuals."
+    ],
+    "economic_medical_importance": "It can cause urinary tract infections (UTIs), respiratory infections, and sepsis in hospital settings. In Nigeria, it had been reported to contaminate Irish potato flour in Jos (Danladi et al., 2023).",
+    "disease_caused": "Urinary Tract Infections, respiratory infections, sepsis.",
+    "host_name": "Humans and animals.",
+    "mode_of_transmission": "Fecal-oral route, nosocomial transmission in healthcare settings"
+    },
+    {
+    "name": "Clostridium sp",
+    "image": "Clostridium sp.png",
+    "description": "Clostridium is a diverse genus of Gram-positive, spore-forming bacteria found in soil and the human gut.",
+    "features": [
+        "Ability to form oval or spherical endospores.",
+        "Many species are anaerobic.",
+        "Chemoorganotrophic, fermentative and catalase negative."
+    ],
+    "economic_medical_importance": "They are responsible for many cases of food spoilage especially, even in canned foods. Some species are used in industrial processes, while others are pathogens causing diseases like botulism and tetanus. In Nigeria, it is reported to have a bioremediative capability for polluted environments (Oladipo and Oluwatosin et al., 2023)",
+    "disease_caused": "Botulism, tetanus, gas gangrene.",
+    "host_name": "Humans, animals, and the environment.",
+    "mode_of_transmission": "Botulism through contaminated food, tetanus through wound contamination, gas gangrene through wound infection."
+    },
+    {
+    "name": "Corynobacterium diphtheria",
+    "image": "Corynobacterium diphtheria.jpeg",
+    "description": "Corynobacterium diphtheriae is a bacterium causing diphtheria, a potentially severe respiratory disease.",
+    "features": [
+        "Produces diphtheria toxin, leading to characteristic pseudomembrane formation in the throat."
+    ],
+    "economic_medical_importance": "Diphtheria vaccination has greatly reduced its incidence, but outbreaks can still occur.",
+    "disease_caused": "Diphtheria, characterized by respiratory symptoms and pseudomembrane formation.",
+    "host_name": "Humans.",
+    "mode_of_transmission": "Airborne respiratory droplets."
+    },
+    {
+        "name": "Brucella (haemotophilia)",
+        "image": "Brucella haemotophilia.jpg",
+        "description": "Brucella species are small, Gram-negative, facultative intracellular bacteria that cause brucellosis, a zoonotic infection.",
+        "features": [
+          "Intracellular pathogens with a preference for infecting macrophages and causing chronic infections."
+        ],
+        "economic_medical_importance": "Brucellosis affects livestock and humans, leading to significant economic losses and health implications. In Nigeria, Brucella isolates from rhizospheric soils had been reported to solubilize phosphate (Osuyi et al., 2023).",
+        "disease_caused": "Brucellosis, a febrile illness with symptoms like fever, malaise, and muscle pain.",
+        "host_name": "Livestock animals (cattle, goats, sheep) and humans.",
+        "mode_of_transmission": "Direct contact with infected animals, consumption of contaminated dairy products, and inhalation of contaminated aerosols."
+      },
+      {
+        "name": "Citrobacter sp",
+        "image": "Citrobacter_sp.jpg",
+        "description": "Citrobacter is a genus of Gram-negative bacteria commonly found in water, soil, and the human digestive tract.",
+        "features": [
+          "Opportunistic pathogens that can cause infections, especially in immunocompromised individuals."
+        ],
+        "economic_medical_importance": "It can cause urinary tract infections (UTIs), respiratory infections, and sepsis in hospital settings. In Nigeria, it had been reported to contaminate Irish potato flour in Jos (Danladi et al., 2023).",
+        "disease_caused": "Urinary Tract Infections, respiratory infections, sepsis.",
+        "host_name": "Humans and animals.",
+        "mode_of_transmission": "Fecal-oral route, nosocomial transmission in healthcare settings"
+      },
+      {
+        "name": "Clostridium sp",
+        "image": "Clostridium sp.png",
+        "description": "Clostridium is a diverse genus of Gram-positive, spore-forming bacteria found in soil and the human gut.",
+        "features": [
+          "Ability to form oval or spherical endospores.",
+          "Many species are anaerobic.",
+          "Chemoorganotrophic, fermentative and catalase negative."
+        ],
+        "economic_medical_importance": "They are responsible for many cases of food spoilage especially, even in canned foods. Some species are used in industrial processes, while others are pathogens causing diseases like botulism and tetanus. In Nigeria, it is reported to have a bioremediative capability for polluted environments (Oladipo and Oluwatosin et al., 2023)",
+        "disease_caused": "Botulism, tetanus, gas gangrene.",
+        "host_name": "Humans, animals, and the environment.",
+        "mode_of_transmission": "Botulism through contaminated food, tetanus through wound contamination, gas gangrene through wound infection."
+      },
+      {
+        "name": "Corynobacterium diphtheria",
+        "image": "Corynobacterium diphtheria.jpg",
+        "description": "Corynobacterium diphtheriae is a bacterium causing diphtheria, a potentially severe respiratory disease.",
+        "features": [
+          "Produces diphtheria toxin, leading to characteristic pseudomembrane formation in the throat."
+        ],
+        "economic_medical_importance": "Diphtheria vaccination has greatly reduced its incidence, but outbreaks can still occur.",
+        "disease_caused": "Diphtheria, characterized by respiratory symptoms and pseudomembrane formation.",
+        "host_name": "Humans.",
+        "mode_of_transmission": "Airborne respiratory droplets."
+      },
+{
+    "name": "Enterobacter aerogenes",
+    "image": "Enterobacter_aerogenes.png",
+    "description": "Enterobacter aerogenes is a Gram-negative bacterium belonging to the Enterobacteriaceae family.",
+    "features": [
+      "Enterobacter aerogenes is a facultative anaerobe, meaning it can grow both in the presence and absence of oxygen.",
+      "It has a complex cell wall structure with lipopolysaccharides, which contribute to its endotoxin production.",
+      "It is motile due to the presence of flagella and exhibits a negative reaction in the Gram stain."
+    ],
+    "economic_medical_importance": "It plays a role in nitrogen fixation and is involved in the degradation of organic matter. It can cause opportunistic infections, particularly in individuals with compromised immune systems, such as hospital-acquired pneumonia, urinary tract infections, and bloodstream infections. In Nigeria...",
+    "disease_caused": "Enterobacter aerogenes is often associated with hospital-acquired infections, especially in intensive care units. It can cause respiratory tract infections, urinary tract infections, wound infections, and bloodstream infections.",
+    "host_name": "Enterobacter aerogenes can be found in the gastrointestinal tract of humans and animals.",
+    "mode_of_transmission": "In healthcare settings, it is primarily transmitted through contact with contaminated surfaces, medical devices, or hands of healthcare workers. It can also spread through person-to-person transmission."
+  },
+  {
+    "name": "Escherichia coli",
+    "image": "Escherichia coli.png",
+    "description": "Escherichia coli, often referred to as E. coli, is a Gram-negative, rod-shaped bacterium commonly found in the lower intestines of warm-blooded animals, including humans.",
+    "features": [
+      "E. coli is a facultative anaerobe that can grow both with and without oxygen.",
+      "It has a cell wall with lipopolysaccharides which aids in its classification as a Gram-negative bacterium.",
+      "It can exhibit motility through the presence of flagella and can ferment lactose."
+    ],
+    "economic_medical_importance": "In the environment, certain strains of E. coli are used as indicators of fecal contamination in water sources. Certain pathogenic strains of E. coli can cause various illnesses, including foodborne diseases such as diarrhea, urinary tract infections, and more severe conditions such as hemolytic uremic syndrome. In Nigeria...",
+    "disease_caused": "E. coli is responsible for a range of diseases, including urinary tract infections, gastrointestinal infections, meningitis, and septicemia. Some strains, such as enterohemorrhagic E. coli (EHEC), can cause severe and potentially life-threatening complications, including bloody diarrhea and kidney damage.",
+    "host_name": "E. coli is commonly found in the intestines of humans and animals.",
+    "mode_of_transmission": "It can be transmitted through the consumption of contaminated food or water, contact with infected individuals or animals, or improper hygiene practices."
+  },
+  {
+    "name": "Enterobacter sp",
+    "image": "Enterobacter sp.png",
+    "description": "The term 'Enterobacter sp.' refers to a group of Gram-negative bacteria within the Enterobacter genus. They are facultatively anaerobic, rod-shaped bacteria commonly found in soil, water, and the gastrointestinal tracts of humans and animals.",
+    "features": [
+      "They have a cell wall with lipopolysaccharides, making them Gram-negative.",
+      "They are motile, possessing flagella. They can ferment various sugars and exhibit variable antibiotic resistance patterns."
+    ],
+    "economic_medical_importance": "In the environment, they play a role in nitrogen fixation and organic matter decomposition. Certain species, including Enterobacter cloacae and Enterobacter aerogenes, can cause opportunistic infections in hospitalized patients and individuals with compromised immune systems. In Nigeria...",
+    "disease_caused": "Enterobacter species can cause a range of infections, including urinary tract infections, bloodstream infections, respiratory tract infections, and surgical site infections. Some strains may produce extended-spectrum beta-lactamases (ESBLs), which confer resistance to many antibiotics.",
+    "host_name": "Enterobacter species are commonly found in the gastrointestinal tract of humans and animals.",
+    "mode_of_transmission": "In healthcare settings, they can be transmitted through contact with contaminated surfaces, medical devices, or the hands of healthcare workers. Person-to-person transmission is also possible."
+  },
+  {
+    "name": "Enterococcus cloacae",
+    "image": "Enterococcus cloacae.png",
+    "description": "Enterococcus cloacae is a Gram-positive bacterium that belongs to the Enterococcus genus. It is a facultative anaerobe and can be found in various environments, including the gastrointestinal tracts of humans and animals, as well as soil and water.",
+    "features": [
+      "Enterococcus cloacae has a cell wall composition similar to other Gram-positive bacteria.",
+      "It can survive in harsh conditions, including high salt concentrations and acidic environments.",
+      "It is non-motile and does not form spores."
+    ],
+    "economic_medical_importance": "Some strains are used in the production of fermented foods, such as cheese. In a clinical setting, Enterococcus species, including Enterococcus cloacae, can cause infections, especially in immunocompromised individuals or those with underlying conditions.",
+    "disease_caused": "Enterococcus cloacae can cause various infections, including urinary tract infections, bloodstream infections, surgical site infections, and endocarditis. It is known to exhibit resistance to several antibiotics, making treatment challenging in some cases.",
+    "host_name": "Enterococcus cloacae can colonize the gastrointestinal tracts of humans and animals.",
+    "mode_of_transmission": "In healthcare settings, it can be transmitted through contact with contaminated surfaces, medical devices, or person-to-person spread. It can also be present in the environment, particularly in water sources."
+  },
+  {
+    "name": "Enterococcus faecalis",
+    "image": "Enterococcus faecalis.png",
+    "description": "Enterococcus faecalis is a Gram-positive bacterium that belongs to the Enterococcaceae family. It is an anaerobic facultative organism commonly found in the gastrointestinal tracts of humans and animals.",
+    "features": [
+      "E. faecalis is a spherical-shaped bacterium, arranged in pairs or short chains.",
+      "It forms slow greyish-white colonies when grown on agar plates.",
+      "It is able to survive in a wide range of environments, including the human body, soil, water, and food.",
+      "It has the ability to tolerate high salt water concentrations, as well as acidic and alkaline conditions."
+    ],
+    "economic_medical_importance": "E. faecalis plays a crucial role in various ecological processes, such as carbon cycling and nutrient recycling. It is commonly used in probiotics and is believed to contribute to a healthy gut microbiome. In Nigeria, freshly dressed chicken meat and commercially retailed raw frozen chicken meat harbor multidrug vancomycin-resistant E. faecalis.",
+    "disease_caused": "It can cause a range of infections, including urinary tract infections, surgical site infections, bloodstream infections, and endocarditis.",
+    "host_name": "It can colonize the gastrointestinal tracts of humans and animals.",
+    "mode_of_transmission": "It is primarily transmitted through the fecal-oral route."
+  },{
+    "name": "Enterococcus sp",
+    "image": "Enterococcus_sp.png",
+    "description": "Enterococcus sp. is a genus of bacteria that belongs to the Enterococcaceae family. They are gram-positive, facultative anaerobic organisms, commonly found in the gastrointestinal tracts of humans and animals.",
+    "features": [
+      "They are cocci-shaped bacteria that can form pairs or short chains.",
+      "Enterococcus sp. are known for their ability to survive in harsh environments and are often resistant to multiple antibiotics."
+    ],
+    "economic_medical_importance": "Enterococcus sp. can cause various infections, including urinary tract infections, bloodstream infections, endocarditis, and intra-abdominal infections. Some strains have acquired resistance to multiple antibiotics, making them challenging to treat.",
+    "disease_caused": "Enterococcus sp. can cause infections such as urinary tract infections, endocarditis, bacteremia, and wound infections.",
+    "host_name": "Enterococcus sp. can colonize the gastrointestinal tracts of humans and animals.",
+    "mode_of_transmission": "The bacteria can be transmitted through the consumption of contaminated food, person-to-person contact, or contact with contaminated surfaces."
+  },{
+    "name": "Enterococcus faecalis",
+    "image": "Enterococcus faecalis.png",
+    "description": "Enterococcus faecalis is a Gram-positive bacterium that belongs to the Enterococcus genus. It is an anaerobic facultative organism commonly found in the gastrointestinal tracts of human and animals.",
+    "features": [
+      "E. faecalis is a spherical-shaped bacterium, arranged in pairs or short chains.",
+      "It forms slow greyish-white colonies when grown on agar plates.",
+      "It is able to survive in a wide range of environments, including the human body, soil, water, and food.",
+      "It has the ability to tolerate high salt water concentrations, as well as acidic and alkaline conditions."
+    ],
+    "economic_medical_importance": [
+      "E. faecalis plays a crucial role in various ecological processes, such as carbon cycling and nutrient recycling.",
+      "It is commonly used in probiotics and is believed to contribute to a healthy gut microbiome.",
+      "In Nigeria, freshly dressed chicken meat and commercially retailed row frozen chicken meat harbor multidrug vancomycin-resistant E. faecalis."
+    ],
+    "disease_caused": "E. faecalis can cause a range of infections, including urinary tract infections, surgical site infections, bloodstream infections, and endocarditis.",
+    "host_name": "It can colonize the gastrointestinal tracts of humans and animals.",
+    "mode_of_transmission": "It is primarily transmitted though the fecal-oral route."
+  },
+  {
+    "name": "Enterococcus sp",
+    "image": "Enterococcus sp.png",
+    "description": "Enterococcus sp. is a genus of bacteria that belongs to the Enterococcaceae family. They are gram-positive, facultative anaerobic organisms, commonly found in the gastrointestinal tracts of humans and animals.",
+    "features": [
+      "They are cocci-shaped bacteria that can form pairs or short chains.",
+      "Enterococcus sp. are known for their ability to survive in harsh environments and are often resistant to multiple antibiotics."
+    ],
+    "economic_medical_importance": [
+      "Enterococcus sp. can cause various infections, including urinary tract infections, bloodstream infections, endocarditis, and intra-abdominal infections.",
+      "Some strains have acquired resistance to multiple antibiotics, making them challenging to treat."
+    ],
+    "disease_caused": "Enterococcus sp. can cause infections such as urinary tract infections, endocarditis, bacteremia, and wound infections.",
+    "host_name": "Enterococcus sp. can colonize the gastrointestinal tracts of humans and animals.",
+    "mode_of_transmission": "The bacteria can be transmitted through the consumption of contaminated food, person-to-person contact, or contact with contaminated surfaces."
+  },
+  {
+    "name": "Haemophilus influenzae",
+    "image": "Haemophilus influenzae.png",
+    "description": "Haemophilus influenzae is a small, gram-negative bacterium that commonly colonizes the upper respiratory tract of humans.",
+    "features": [
+      "Haemophilus influenzae is a pleomorphic bacterium, meaning it can occur in various shapes.",
+      "It requires certain growth factors from its host and is fastidious, often requiring enriched media for cultivation."
+    ],
+    "economic_medical_importance": [
+      "Haemophilus influenzae is involved in a range of diseases, including respiratory tract infections, meningitis, otitis media, and septicemia.",
+      "It was previously a leading cause of bacterial meningitis in children before the introduction of the H. influenzae type b (Hib) vaccine."
+    ],
+    "disease_caused": "Haemophilus influenzae can cause diseases such as otitis media, sinusitis, pneumonia, bronchitis, meningitis, and septicemia.",
+    "host_name": "Haemophilus influenzae colonizes the upper respiratory tract of humans.",
+    "mode_of_transmission": "It is primarily transmitted through respiratory droplets, close contact, or direct contact with respiratory secretions."
+  },
+  {
+    "name": "Klebsiella oxytoca",
+    "image": "Klebsiella oxytoca.png",
+    "description": "Klebsiella oxytoca is a gram-negative bacterium that is a member of the Klebsiella genus. It is closely related to Klebsiella pneumoniae.",
+    "features": [
+      "Klebsiella oxytoca is a rod-shaped bacterium that is motile by peritrichous flagella.",
+      "It is oxidase-negative, ferments glucose, and produces acid and gas."
+    ],
+    "economic_medical_importance": [
+      "Klebsiella oxytoca is an opportunistic pathogen that can cause various infections, particularly in healthcare settings.",
+      "It is known for its ability to develop antibiotic resistance and cause outbreaks of infections."
+    ],
+    "disease_caused": "Klebsiella oxytoca can cause infections such as urinary tract infections, respiratory tract infections, wound infections, and septicemia.",
+    "host_name": "Klebsiella oxytoca can colonize the gastrointestinal tract of humans and animals.",
+    "mode_of_transmission": "It is primarily transmitted through contaminated hands, medical devices, or exposure to environmental sources."
+  },
+  {
+    "name": "Klebsiella pneumonia",
+    "image": "Klebsiella pneumonia.png",
+    "description": "Klebsiella pneumonia is a bacterium that belongs to the enterobacteriaceae family. It is a facultative anaerobe, meaning it can survive in both aerobic and anaerobic conditions. It is non-motile and has a capsule that protects it from the host’s immune system.",
+    "features": [
+      "It has an ability to develop antibiotic resistance.",
+      "Facultative anaerobe."
+    ],
+    "economic_medical_importance": [
+      "It is an opportunistic pathogen.",
+      "It can cause nosocomial infection."
+    ],
+    "disease_caused": "Pneumonia",
+    "host_name": "Human",
+    "mode_of_transmission": "Respiratory droplets and contaminated medical equipment."
+  },
+  {
+    "name": "Klebsiella sp",
+    "image": "Klebsiella sp.png",
+    "description": "Klebsiella sp. is a genus of Gram-negative bacteria commonly found in the environment, as well as in the human respiratory and gastrointestinal tracts.",
+    "features": [
+      "They are non-motile, encapsulated bacteria that can exhibit either a smooth or mucoid colony appearance on agar plates."
+    ],
+    "economic_medical_importance": [
+      "Some strains of Klebsiella sp. are opportunistic pathogens that can cause various infections, including pneumonia, urinary tract infections, and bloodstream infections.",
+      "In Nigeria, it is found in the toilet and door handles and in mint leaves and lettuce grown in Lagos. It is also associated with the spoilage of avocado pear fruits."
+    ],
+    "disease_caused": "Pneumonia, urinary tract infections, wound infections, and other healthcare-associated infections.",
+    "host_name": "Humans, animals, and plants.",
+    "mode_of_transmission": "It can be transmitted through direct contact with infected individuals, contaminated surfaces, or by inhaling respiratory droplets."
+  },
+  {
+    "name": "Lactobacillus casei",
+    "image": "Lactobacillus casei.png",
+    "description": "Lactobacillus casei is a Gram-positive bacterium that is a part of the Lactobacillus genus.",
+    "features": [
+      "It is a rod-shaped bacteria.",
+      "It is non-spore forming.",
+      "Facultatively anaerobic.",
+      "Usually motile."
+    ],
+    "economic_medical_importance": [
+      "Lactobacillus casei is commonly used in the production of fermented dairy products, such as yogurt, due to its probiotic properties and ability to enhance digestion and boost the immune system.",
+      "In Nigeria, it can be used for the treatment of type 2 diabetes."
+    ],
+    "disease_caused": "Lactobacillus casei is generally considered safe and is not known to cause any disease in humans.",
+    "host_name": "Lactobacillus casei is commonly found in the gastrointestinal tract of humans and some animals.",
+    "mode_of_transmission": "It is mainly transmitted through the consumption of fermented products containing Lactobacillus casei."
+  },
+  {
+    "name": "Lactobacillus fermentum",
+    "image": "Lactobacillus fermentum.jpeg",
+    "description": "Lactobacillus fermentum is a Gram-positive bacteria that belongs to the Lactobacillus genus.",
+    "features": [
+      "It is a rod-shaped bacteria.",
+      "It is non-spore forming.",
+      "Anaerobic or facultatively anaerobic.",
+      "Typically motile."
+    ],
+    "economic_medical_importance": [
+      "Lactobacillus fermentum is often used as a probiotic in various commercial products.",
+      "It plays a role in promoting digestive health and boosting the immune system.",
+      "In Nigeria, it reported to possess probiotic properties and can be used as prophylaxis against gastrointestinal diseases."
+    ],
+    "disease_caused": "Lactobacillus fermentum is generally considered safe and is not known to cause any disease in humans.",
+    "host_name": "Lactobacillus fermentum can be found in the gastrointestinal tract of humans and animals.",
+    "mode_of_transmission": "It is usually transmitted through consumption of foods or supplements containing Lactobacillus fermentum."
+  },
+  {
+    "name": "Lactobacillus helveticus",
+    "image": "Lactobacillus_helveticus.jpeg",
+    "description": "Lactobacillus helveticus is a Gram-positive bacteria found in the Lactobacillus genus.",
+    "features": [
+      "It is a rod-shaped bacteria.",
+      "Non-spore forming.",
+      "Typically motile."
+    ],
+    "economic_medical_importance": [
+      "Lactobacillus helveticus is used in the production of cheese, particularly Swiss and Italian varieties, as it contributes to flavor and texture development.",
+      "In Nigeria,"
+    ],
+    "disease_caused": "Lactobacillus helveticus is generally considered safe and is not known to cause any disease in humans.",
+    "host_name": "Lactobacillus helveticus is commonly found in the gastrointestinal tract of humans and animals.",
+    "mode_of_transmission": "It is primarily transmitted through the consumption of foods containing Lactobacillus helveticus, such as cheese."
+  },
+  {
+    "name": "Lactobacillus plantarum",
+    "image": "Lactobacillus plantarum.jpeg",
+    "description": "Lactobacillus plantarum is a Gram-positive bacteria belonging to the Lactobacillus genus.",
+    "features": [
+      "It is a rod-shaped bacteria.",
+      "It is non-spore forming.",
+      "Anaerobic or facultatively anaerobic.",
+      "Typically motile."
+    ],
+    "economic_medical_importance": [
+      "Lactobacillus plantarum is widely used in the food industry for fermenting vegetables, sourdough, and other fermented foods.",
+      "It is also utilized as a probiotic due to its potential health benefits.",
+      "In Nigeria, it can be used for the treatment of type 2 diabetes (Esezi-Ovila et al., 2023)."
+    ],
+    "disease_caused": "Lactobacillus plantarum is generally considered safe and is not known to cause any disease in humans.",
+    "host_name": "Lactobacillus plantarum can be found in the gastrointestinal tract of humans and animals.",
+    "mode_of_transmission": "It is mainly transmitted through the consumption of foods that have been fermented using Lactobacillus plantarum."
+  },
+  {
+    "name": "Lactobacillus sp",
+    "image": "Lactobacillus sp.jpg",
+    "description": "Lactobacillus sp. is a genus of Gram-positive bacteria with various species.",
+    "features": [
+      "These bacteria are typically rod-shaped and can be motile or non-motile.",
+      "They are non-spore forming, facultatively anaerobic, and commonly found in the gastrointestinal and genital tracts."
+    ],
+    "economic_medical_importance": [
+      "Certain species of Lactobacillus are used in the production of fermented foods and as probiotics to promote gut health.",
+      "In Nigeria, organisms of this species are reported to be efficacious in the treatment of type two diabetes (Esezi-Ovila et al., 2023). However, isolates from processed milk could be used for microbial synthesis of homofermentive lactic acid (Osho and Awosile 2023)."
+    ],
+    "disease_caused": "Lactobacillus sp. is generally not considered pathogenic and does not commonly cause diseases in humans.",
+    "host_name": "Lactobacillus sp. can be found in the gastrointestinal and genital tracts of humans and animals.",
+    "mode_of_transmission": "Transmission of Lactobacillus sp. typically occurs through the ingestion of contaminated food or the colonization of mucosal surfaces."
+  },
+  {
+    "name": "Lactobacillus delbrueckii",
+    "image": "Lactobacillus delbrueckii.png",
+    "description": "Lactobacillus delbrueckii is a Gram-positive, non-spore forming bacteria belonging to the Lactobacillus genus.",
+    "features": [
+      "It is a rod-shaped bacteria, non-spore forming, and typically motile."
+    ],
+    "economic_medical_importance": [
+      "Lactobacillus delbrueckii is used in the production of fermented dairy products, such as yogurt, due to its ability to convert lactose to lactic acid, which contributes to the desired taste and texture.",
+      "In Nigeria,"
+    ],
+    "disease_caused": "Lactobacillus delbrueckii is generally considered safe and is not known to cause disease in humans.",
+    "host_name": "Lactobacillus delbrueckii can be found in the gastrointestinal tract of humans and animals.",
+    "mode_of_transmission": "It is primarily transmitted through the consumption of foods containing Lactobacillus delbrueckii, such as yogurt."
+  },
+  {
+    "name": "Listeria sp",
+    "image": "Listeria spp.png",
+    "description": "Listeria spp is a genus of Gram-positive, rod-shaped bacteria belonging to the family Listeriaceae. It consists of several species, including Listeria monocytogenes, which is the most pathogenic species to humans.",
+    "features": [
+      "Listeria spp are facultative anaerobes that can survive in various environments, including soil, water, and food.",
+      "They are non-spore forming and exhibit flagellar motility."
+    ],
+    "economic_medical_importance": [
+      "Listeria monocytogenes is a significant foodborne pathogen, causing the disease known as listeriosis. This bacterium can contaminate a wide range of food products, leading to outbreaks and product recalls.",
+      "Listeriosis primarily affects pregnant women, newborns, elderly individuals, and immunocompromised individuals, potentially resulting in severe complications or even death.",
+      "In Nigeria,"
+    ],
+    "disease_caused": "Listeriosis is the disease caused by Listeria monocytogenes. Symptoms include flu-like symptoms, meningitis, septicemia, and infections of the central nervous system.",
+    "host_name": "Listeria spp can infect both humans and animals, including livestock, poultry, and pets.",
+    "mode_of_transmission": "Listeria spp can be acquired through the consumption of contaminated food, such as unpasteurized dairy products, raw vegetables, deli meats, and smoked seafood."
+  },
+  {
+    "name": "Lysinibacillus sp",
+    "image": "Lysinibacillus sp.png",
+    "description": "Lysinibacillus sp is a genus of Gram-positive, spore-forming bacteria that belongs to the family Bacillaceae. It comprises various species with diverse ecological niches.",
+    "features": [
+      "Lysinibacillus spp are aerobic or facultative anaerobic bacteria that have a distinct rod-shaped morphology.",
+      "They form endospores, which are highly resistant to environmental stresses."
+    ],
+    "economic_medical_importance": [
+      "Some species of Lysinibacillus have been studied for their potential in biotechnological applications, such as enzyme production, biocontrol agents, and biofertilizers.",
+      "Lysinibacillus spp are generally considered opportunistic pathogens and are rarely associated with human infections.",
+      "In Nigeria,"
+    ],
+    "disease_caused": "In humans, infections caused by Lysinibacillus spp are rare. When they do occur, they are typically associated with immunocompromised or hospitalized individuals and can manifest as localized or systemic infections.",
+    "host_name": "Lysinibacillus spp can be found in the environment, including soil, water, and plant-associated habitats.",
+    "mode_of_transmission": "The mode of transmission for Lysinibacillus spp infections in humans is not well-defined, but it is believed to be mainly through contact with contaminated environmental sources or healthcare-associated transmission."
+  },
+  {
+    "name": "Microbacterium",
+    "image": "Microbacterium.png",
+    "description": "Microbacterium sp is a genus of Gram-positive, non-spore-forming bacteria within the family Microbacteriaceae. It encompasses a diverse group of species with various ecological roles.",
+    "features": [
+      "Microbacterium spp are aerobic or facultatively anaerobic bacteria with a variable morphological appearance, ranging from rods to coccoid forms.",
+      "They have been found to produce distinctive pigments, such as yellow or orange, which can aid in their identification."
+    ],
+    "economic_medical_importance": [
+      "Some species of Microbacterium have been used in bioremediation processes for their ability to degrade pollutants and contribute to environmental cleanup.",
+      "In a medical context, Microbacterium spp are generally considered opportunistic pathogens and rarely cause infections in humans.",
+      "In Nigeria, it is reported to be a phosphate-solubilizing bacteria and could be used as biofertilizers which are cheap and ecofriendly (Uyi et al., 2023)."
+    ],
+    "disease_caused": "Infections caused by Microbacterium spp in humans are relatively uncommon but can occur in immunocompromised individuals or those with indwelling medical devices. They may lead to localized or systemic infections, such as skin and soft tissue infections or bacteremia.",
+    "host_name": "Microbacterium spp can be found in various environments, including soil, water, and plant surfaces.",
+    "mode_of_transmission": "The exact mode of transmission for Microbacterium spp infections in humans is not well-defined. However, it is believed to be mainly through contact with contaminated environmental sources or through invasive medical procedures."
+  },
+  {
+    "name": "Micrococcus sp",
+    "image": "Micrococcus sp.png",
+    "description": "Micrococcus is a genus of Gram-positive, spherical bacteria that are typically found in soil, water, and dairy products. They form small colonies and are often pigmented.",
+    "features": [
+      "Micrococcus is aerobic and non-motile.",
+      "They are catalase-positive, which means they can break down hydrogen peroxide.",
+      "They do not form endospores, and their cell walls contain peptidoglycan."
+    ],
+    "economic_medical_importance": [
+      "Micrococcus is generally considered non-pathogenic to humans and animals.",
+      "They can occasionally cause infections in immunocompromised individuals. In the food industry, some species of Micrococcus are used for the fermentation of dairy products.",
+      "In Nigeria, Micrococcus isolated from freshwater habitat can be used for the biodegradation of drilling fluids."
+    ],
+    "disease_caused": "Micrococcus species are usually opportunistic pathogens, causing infections such as bacteremia, endocarditis, and urinary tract infections.",
+    "host_name": "Micrococcus can be found in various environments, including the human skin, respiratory tract, and mucous membranes.",
+    "mode_of_transmission": "Transmission can occur through direct contact, respiratory droplets, or contaminated surfaces."
+  },
+  {
+    "name": "Mycobacterium laprae",
+    "image": "Mycobacterium leprae.png",
+    "description": "Mycobacterium leprae is an acid-fast, slow-growing bacterium that causes leprosy. It primarily affects the skin, peripheral nerves, mucosa of the upper respiratory tract, and eyes.",
+    "features": [
+      "Mycobacterium leprae has a unique cell wall structure with high amounts of mycolic acids, which gives it its characteristic acid-fast property.",
+      "It cannot be cultured in vitro, making it difficult to study and diagnose."
+    ],
+    "economic_medical_importance": [
+      "Leprosy, caused by Mycobacterium leprae, remains a significant public health concern in many countries. Although it is curable with multidrug therapy, stigma and discrimination associated with the disease persist."
+    ],
+    "disease_caused": "Mycobacterium leprae causes leprosy, a chronic infectious disease that primarily affects the skin and peripheral nerves. It presents with a spectrum of symptoms, including skin lesions, nerve damage, and deformities if left untreated.",
+    "host_name": "Humans are the only known reservoir for Mycobacterium leprae.",
+    "mode_of_transmission": "Transmission occurs through prolonged close contact with untreated individuals with leprosy, mainly through respiratory droplets."
+  },
+  {
+    "name": "Mycobacterium spp",
+    "image": "Mycobacterium spp.png",
+    "description": "Mycobacterium spp. is a diverse genus of acid-fast bacteria that includes several species, some of which are pathogenic to humans and animals.",
+    "features": [
+      "Mycobacterium spp. are characterized by their acid-fast cell walls, which contain mycolic acids.",
+      "They are aerobic and can be either motile or non-motile.",
+      "They are widely distributed in nature, commonly found in soil and water."
+    ],
+    "economic_medical_importance": [
+      "Some species of Mycobacterium can cause serious diseases in humans, such as tuberculosis and leprosy.",
+      "Mycobacterium spp. Can infect animals, causing diseases like Johne's disease in cattle.",
+      "In Nigeria, it is reprted to increase the pathogenic and virulence profile of stenotrophomonas maltophilia (Oluchukwu et al. 2023)"
+    ],
+    "disease_caused": "Different species of Mycobacterium can cause a range of diseases, including tuberculosis (Mycobacterium tuberculosis), leprosy (Mycobacterium leprae), and atypical mycobacterial infections (nontuberculous mycobacteria).",
+    "host_name": "The host range and modes of transmission vary depending on the specific Mycobacterium species. Mycobacterium tuberculosis, for example, primarily infects humans.",
+    "mode_of_transmission": "It is transmitted through inhalation of respiratory droplets from infected individuals."
+  },
+  {
+    "name": "Mycobacterium tuberculosis",
+    "image": "Mycobacterium tuberculosis.png",
+    "description": "Mycobacterium tuberculosis is a pathogenic bacterium that causes tuberculosis, a contagious disease primarily affecting the lungs but can also impact other organs.",
+    "features": [
+      "It is an acid-fast, non-motile bacillus with a distinctive cell wall structure containing mycolic acids.",
+      "Mycobacterium tuberculosis grows slowly and forms characteristic colonies on culture media."
+    ],
+    "economic_medical_importance": [
+      "Tuberculosis has significant global health and economic implications. It is a leading cause of death worldwide, particularly in developing countries."
+    ],
+    "disease_caused": "Mycobacterium tuberculosis causes tuberculosis, a disease characterized by respiratory symptoms such as persistent cough, fever, weight loss, and fatigue. It can also affect other organs in extrapulmonary tuberculosis.",
+    "host_name": "Humans are the primary host for Mycobacterium tuberculosis.",
+    "mode_of_transmission": "Transmission occurs through inhalation of respiratory droplets from infected individuals, typically through close and prolonged contact."
+  },
+  {
+    "name": "Neisseria meningitidis",
+    "image": "Neisseria meningitidis.png",
+    "description": "Neisseria meningitidis is a Gram-negative bacterium that colonizes the human nasopharynx. It is a common cause of meningitis and sepsis.",
+    "features": [
+      "Neisseria meningitidis is a diplococcus, often appearing bean-shaped under the microscope.",
+      "It is encapsulated and can generate several antigenic variations, contributing to its pathogenicity. It requires enriched media for growth."
+    ],
+    "economic_medical_importance": [
+      "Meningococcal meningitis caused by Neisseria meningitidis is a severe and potentially fatal disease.",
+      "It can result in outbreaks in crowded settings such as dormitories and military barracks, requiring prompt diagnosis and treatment."
+    ],
+    "disease_caused": "Neisseria meningitidis causes meningococcal meningitis, an inflammation of the meninges (protective membranes) surrounding the brain and spinal cord. It can also cause septicemia (bloodstream infection).",
+    "host_name": "Humans are the natural reservoir for Neisseria meningitidis.",
+    "mode_of_transmission": "It is transmitted through respiratory droplets or direct contact with respiratory secretions of infected individuals."
+  },
+
+    {
+        "name": "Proteus vulgaris",
+        "image": "Proteus_vulgaris.png",
+        "description": "Proteus vulgaris is a Gram-negative, rod-shaped bacterium that is part of the normal flora of the human gastrointestinal tract. It is widely distributed in natural environments such as water and soil.",
+        "features": [
+        "Proteus vulgaris is motile and exhibits swarming behavior on solid media.",
+        "It produces urease, facilitating urea hydrolysis.",
+        "It can ferment glucose and other sugars, contributing to its versatility as a pathogen."
+        ],
+        "economic_medical_importance": [
+        "Proteus vulgaris can cause opportunistic infections, particularly urinary tract infections.",
+        "It can also be involved in wound infections and respiratory infections, especially in immunocompromised individuals."
+        ],
+        "disease_caused": "Proteus vulgaris is associated with various infections, including urinary tract infections, wound infections, and pneumonia. It can develop multidrug resistance, posing challenges in treatment.",
+        "host_name": "Proteus vulgaris can colonize the human gastrointestinal tract asymptomatically.",
+        "mode_of_transmission": "It can cause infections in susceptible individuals, often transmitted nosocomially (in healthcare settings) through contaminated medical equipment or personnel."
+    },
+    {
+        "name": "Pseudomonas aeruginosa",
+        "image": "Pseudomonas_aeruginosa.png",
+        "description": "Pseudomonas aeruginosa is a common Gram-negative, rod-shaped bacterium that is widely distributed in the environment. It is known for its ability to thrive in diverse habitats.",
+        "features": [
+        "Pseudomonas aeruginosa is motile and produces pigmentations, including a blue-green pigment called pyocyanin.",
+        "It is aerobic and can grow on various nutrient sources, including simple sugars and organic compounds."
+        ],
+        "economic_medical_importance": [
+        "Pseudomonas aeruginosa is a significant opportunistic pathogen responsible for various healthcare-associated infections, particularly in immunocompromised individuals.",
+        "It is notorious for its ability to develop antibiotic resistance.",
+        "In Nigeria, it is reported to have a high level of enzyme-mediated carbapenem resistance (Onyi et al. 2023). It also increases the pathogenic and virulence profile of stenotrophomonas maltophilia (Oluchukwu et al. 2023). However, (Fajingbesi et al. 2023) reported that isolates from soil are shown to produce biofilm. It shows a high antibiotic (Adamu-Governor et al. 2023). It also has a high level of antimicrobial resistance against commonly prescribed antibiotics (Nwajiobi et al. 2023). P. aeruginosa isolated from oil-contaminated soil can serve as a useful product for bioremediation of crude oil contaminated soil."
+        ],
+        "disease_caused": "Pseudomonas aeruginosa can cause a range of infections, including pneumonia, urinary tract infections, bloodstream infections, and wound infections. It is a leading cause of nosocomial infections, particularly in intensive care units.",
+        "host_name": "Pseudomonas aeruginosa is a versatile pathogen that can infect both humans and animals.",
+        "mode_of_transmission": "It can be transmitted through direct contact, contaminated medical devices, and healthcare personnel. It can also be found as a colonizer in the respiratory tracts of healthy individuals."
+    },
+    {
+        "name": "Paenibacillus sp",
+        "image": "Paenibacillus_sp.png",
+        "description": "Paenibacillus sp is a group of Gram-positive, rod-shaped bacteria that belong to the Bacillaceae family. They are known for their diverse metabolic capabilities, resilience, and versatility in different environments.",
+        "features": [
+        "Paenibacillus sp exhibits a broad range of physiological and biochemical characteristics.",
+        "They are typically aerobic, can form endospores, and have the ability to produce a wide array of extracellular enzymes. Some species are motile, while others are non-motile."
+        ],
+        "economic_medical_importance": [
+        "They have been utilized in the production of enzymes, antibiotics, and biofuels.",
+        "In medicine, some strains have shown potential for antimicrobial activity.",
+        "In Nigeria, (Oladipo and Oluwatosin et al. 2023) have reported that it has a bioremediative capability for polluted environments, microbial resistance, and tolerance to antibiotics and heavy metal concentration."
+        ],
+        "disease_caused": "Paenibacillus sp is not generally associated with causing diseases in humans. However, in rare cases, it has been reported as an opportunistic pathogen, especially in immunocompromised individuals.",
+        "host_name": "The natural habitat of Paenibacillus sp includes soil, water, plants, and various other ecological niches.",
+        "mode_of_transmission": "Transmission to humans typically occurs through contact with contaminated environmental sources."
+    },
+    {
+        "name": "Proteobacteria",
+        "image": "Proteobacteria.png",
+        "description": "Proteobacteria is a major phylum of bacteria that encompasses a large and diverse group of Gram-negative microorganisms. It is one of the most abundant and widely distributed bacterial phyla.",
+        "features": [
+        "They can be either motile or non-motile, and their metabolic capabilities vary greatly.",
+        "This phylum includes various well-known classes such as Alpha, Beta, Gamma, Delta, and Epsilon Proteobacteria."
+        ],
+        "economic_medical_importance": [
+        "Many species are involved in nitrogen fixation, an essential process for soil fertility.",
+        "Some members of this phylum are also pathogens that cause diseases in humans, animals, and plants.",
+        "In Nigeria, it was established that proteobacteria, among others, plays a major role in the deterioration of Lagos and Ogun states."
+        ],
+        "disease_caused": "Different classes and species of Proteobacteria can cause various diseases. Examples include Helicobacter pylori (gastric ulcers), Escherichia coli (foodborne illnesses), Vibrio cholerae (cholera), and Pseudomonas aeruginosa (hospital-acquired infections).",
+        "host_name": "Proteobacteria can infect a wide range of hosts, including humans, animals, and plants.",
+        "mode_of_transmission": "The mode of transmission differs depending on the specific bacteria and disease, but it can involve direct contact, ingestion of contaminated food or water, or exposure to contaminated environments."
+    },
+    {
+        "name": "Proteus sp",
+        "image": "Proteus_sp.png",
+        "description": "Proteus species are motile and have peritrichous flagella, enabling them to exhibit a swarming type of growth. They are facultative anaerobes, meaning they can thrive in both oxygen-rich and oxygen-poor environments. Proteus bacteria are commonly found in soil, water, and the gastrointestinal tracts of humans and animals.",
+        "features": [
+        "They are notable for their ability to produce urease.",
+        "They are capable of rapid, darting motility due to their flagella."
+        ],
+        "economic_medical_importance": [
+        "They are opportunistic pathogens and can cause a range of infections, including urinary tract infections, respiratory tract infections, wound infections, and septicemia.",
+        "Their ability to form biofilms can make them particularly challenging to treat.",
+        "In Nigeria, it is reported to contaminate carrots (Akosile et al., 2023)."
+        ],
+        "disease_caused": "Proteus mirabilis",
+        "host_name": "They are found in the gastrointestinal tract of humans and other mammals.",
+        "mode_of_transmission": "Transmission typically occurs through the fecal-oral route, often via contaminated food or water."
+    },
+    {
+        "name": "Proteus mirabilis",
+        "image": "Proteus_mirabilis.png",
+        "description": "Proteus mirabilis is a Gram-negative, rod-shaped bacteria belonging to the genus Proteus. It is a highly motile bacterium that exhibits remarkable swarming behavior.",
+        "features": [
+          "P. mirabilis is known for its ability to swarm across surfaces due to its numerous flagella.",
+          "It can produce urease, which helps in the breakdown of urea.",
+          "It is also facultatively anaerobic."
+        ],
+        "economic_medical_importance": [
+          "P. mirabilis is commonly associated with urinary tract infections, particularly in patients with catheters.",
+          "It can also cause wound and respiratory tract infections.",
+          "In certain cases, it has been implicated in kidney stones formation due to its ability to hydrolyze urea.",
+          "In Nigeria, it is the most isolated microorganism in cases of urinary tract infections and has shown significant resistance to several conventional antibiotics (Abhadionmhen and Imeranezor et al. 2023)."
+        ],
+        "disease_caused": "P. mirabilis is a significant cause of complicated urinary tract infections, leading to symptoms such as dysuria, frequent urination, and fever. It can also contribute to the formation of kidney stones, specifically struvite stones, by increasing alkalinity in the urine.",
+        "host_name": "P. mirabilis is a common member of the human gut microbiota and is considered an opportunistic pathogen.",
+        "mode_of_transmission": "The transmission primarily occurs through the colonization of the urinary tract via the ascending route, especially in individuals with compromised urinary tract defenses."
+      },
+      {
+        "name": "Salmonella enterica",
+        "image": "Salmonella enterica.png",
+        "description": "Salmonella enterica is a Gram-negative, rod-shaped bacteria that belongs to the family Enterobacteriaceae. It is a highly diverse species consisting of numerous serovars.",
+        "features": [
+          "S. enterica is motile, with peritrichous flagella.",
+          "It is facultatively anaerobic and can ferment glucose.",
+          "It produces hydrogen sulfide (H2S) and is capable of surviving in various environments."
+        ],
+        "economic_medical_importance": [
+          "Salmonella enterica can cause significant economic losses in the food industry through contamination of animal products, particularly poultry, eggs, and other food sources.",
+          "In medicine, Salmonella is associated with foodborne infections, causing gastrointestinal illnesses.",
+          "In Nigeria, it is reported to contaminate seafood and is multidrug resistant, hence could be of public health concern (Barika et al. 2023)."
+        ],
+        "disease_caused": "Salmonella enterica causes salmonellosis, a foodborne illness characterized by symptoms such as diarrhea, abdominal pain, fever, and vomiting. In severe cases, it can lead to systemic infections such as bloodstream infections (septicemia) and typhoid fever.",
+        "host_name": "S. enterica can infect a broad range of hosts, including humans, animals, and birds.",
+        "mode_of_transmission": "The primary mode of transmission is through ingestion of contaminated food or water, particularly undercooked poultry, eggs, or raw vegetables contaminated with fecal matter."
+      },
+      {
+        "name": "Staphylococcus epidermidis",
+        "image": "Staphylococcus_epidermidis.png",
+        "description": "Staphylococcus epidermidis is a Gram-positive, spherical bacterium that belongs to the genus Staphylococcus. It is part of the normal human skin flora, primarily colonizing the epidermis.",
+        "features": [
+          "S. epidermidis forms grape-like clusters (staphylococci) and is non-motile.",
+          "It is a facultative anaerobe and can ferment glucose.",
+          "It produces a biofilm, which enhances its ability to colonize surfaces."
+        ],
+        "economic_medical_importance": [
+          "While mainly a commensal bacterium, S. epidermidis can cause opportunistic infections, particularly in immunocompromised individuals or those with dwelling medical devices.",
+          "It is frequently associated with infections related to prosthetic devices and catheters.",
+          "Samples obtained from car and office handles exhibit resistance to antibiotics (Adebayo-Olajide et al. 2023)."
+        ],
+        "disease_caused": "S. epidermidis is known to cause biofilm-associated infections, including bacteremia (bloodstream infections), endocarditis, urinary tract infections, and infections associated with prosthetic devices, such as joint replacements and intravenous catheters.",
+        "host_name": "S. epidermidis is part of the normal microflora on human skin and mucous membranes.",
+        "mode_of_transmission": "It can be transmitted through direct contact with contaminated skin or medical devices, such as catheters or implants."
+      },
+      {
+        "name": "Streptococcus pyogenes",
+        "image": "Streptococcus_pyogenes.png",
+        "description": "Streptococcus pyogenes, also known as Group A Streptococcus (GAS), is a Gram-positive, spherical bacterium belonging to the genus Streptococcus. It is an important human pathogen associated with a wide range of infections.",
+        "features": [
+          "S. pyogenes forms chains of cocci and is catalase-negative and facultatively anaerobic.",
+          "It is beta-hemolytic and can produce various virulence factors, including streptolysin O and exotoxins."
+        ],
+        "economic_medical_importance": [
+          "S. pyogenes is a significant cause of bacterial infections in humans, ranging from mild throat and skin infections to severe invasive infections such as necrotizing fasciitis and streptococcal toxic shock syndrome.",
+          "In Nigeria, it causes urinary tract infections, and it is antibiotic resistant (Felix et al. 2023)."
+        ],
+        "disease_caused": "Streptococcus pyogenes can cause streptococcal pharyngitis (strep throat), impetigo (skin infection), cellulitis, scarlet fever, rheumatic fever, and invasive diseases like necrotizing fasciitis (flesh-eating bacteria) and streptococcal toxic shock syndrome.",
+        "host_name": "Humans.",
+        "mode_of_transmission": "It is typically transmitted through respiratory droplets from infected individuals. It may also spread through direct contact with infected skin lesions or contaminated objects."
+      },
+      {
+        "name": "Staphylococcus saprophyticus",
+        "image": "Staphylococcus_saprophyticus.png",
+        "description": "Staphylococcus saprophyticus is a gram-positive bacterium that belongs to the Staphylococcus genus. It is coagulase-negative and is commonly found in the urinary tract of sexually active women.",
+        "features": [
+          "This bacterium is facultative anaerobic and grows in clusters.",
+          "It is a non-pigmented, non-hemolytic bacterium with a thin peptidoglycan layer in its cell wall."
+        ],
+        "economic_medical_importance": [
+          "Staphylococcus saprophyticus is a significant cause of urinary tract infections (UTIs), particularly in young, sexually active females. It is responsible for about 10-20% of community-acquired UTIs and is usually associated with colonization of the urethral system."
+        ],
+        "disease_caused": "Staphylococcus saprophyticus primarily causes urinary tract infections, manifesting as symptoms like frequent urination, painful urination, and urgency. In rare cases, it can lead to more severe complications like pyelonephritis.",
+        "host_name": "Staphylococcus saprophyticus colonizes the urinary tract of humans, primarily affecting sexually active women.",
+        "mode_of_transmission": "It is primarily transmitted through sexual intercourse but can also be acquired through poor personal hygiene."
+      },
+      {
+        "name": "Staphylococcus aureus",
+        "image": "Staphylococcus_aureus.png",
+        "description": "Staphylococcus aureus is a gram-positive bacterium that belongs to the Staphylococcus genus. It is a versatile pathogen that can cause a wide range of infections in various body sites.",
+        "features": [
+          "Staphylococcus aureus is a facultative anaerobic bacterium that grows in clusters.",
+          "It is catalase-positive and coagulase-positive.",
+          "It produces golden-yellow colonies on culture media and can ferment mannitol."
+        ],
+        "economic_medical_importance": [
+          "Staphylococcus aureus is a major human pathogen known for causing a variety of infections, ranging from skin and soft tissue infections to severe bloodstream infections like sepsis.",
+          "It is a common cause of nosocomial (hospital-acquired) and community-acquired infections.",
+          "In Nigeria, it is reported to show antimicrobial resistance (Agbo et al. 2023), show the highest population of phenotypic identity among Staphylococcus species with 38 percent in fresh cow milk obtained from dairy farms in parts of Kaduna state (Umar et al. 2023), and is a considerable prevalence and has some risk factors among a cohort of immunocompromised individuals."
+        ],
+        "disease_caused": "Staphylococcus aureus can cause diverse infections, including skin and wound infections (e.g., impetigo, cellulitis), pneumonia, urinary tract infections, bloodstream infections, and even life-threatening conditions like endocarditis and necrotizing fasciitis.",
+        "host_name": "Staphylococcus aureus is a ubiquitous bacterium that colonizes the skin and mucous membranes of humans.",
+        "mode_of_transmission": "It can be transmitted through direct contact with infected individuals, contaminated objects, or through airborne droplets."
+      },
+      {
+        "name": "Streptococcus pneumoniae",
+        "image": "Streptococcus_pneumoniae.png",
+        "description": "Streptococcus pneumoniae, also known as pneumococcus, is a gram-positive bacterium that is responsible for causing pneumococcal infections.",
+        "features": [
+          "Streptococcus pneumoniae is a facultative anaerobic bacterium that appears in pairs or short chains under a microscope.",
+          "It is encapsulated and possesses at eardrop or lancet shape."
+        ],
+        "economic_medical_importance": [
+          "Streptococcus pneumoniae is a major human pathogen that causes a range of infections, including pneumonia, meningitis, sinusitis, and otitis media.",
+          "It is a leading cause of morbidity and mortality, especially in vulnerable populations like young children, older adults, and individuals with weakened immune systems."
+        ],
+        "disease_caused": "Streptococcus pneumoniae primarily causes respiratory tract infections such as pneumonia, but it can also lead to invasive infections like bacteremia and meningitis. It is one of the most common causes of community-acquired pneumonia.",
+        "host_name": "Streptococcus pneumoniae colonizes the nasopharynx of humans and is commonly transmitted through respiratory droplets.",
+        "mode_of_transmission": "It can be spread through close contact with infected individuals, especially during coughing or sneezing."
+      },
+      {
+        "name": "Salmonella enteritidis",
+        "image": "Salmonella enteritidis.png",
+        "description": "Salmonella enteritidis is a gram-negative bacterium belonging to the Salmonella genus. It is a common cause of foodborne illnesses.",
+        "features": [
+          "Salmonella enteritidis is a motile bacterium with a flagellum, allowing it to move in a liquid environment.",
+          "It is facultative anaerobic and has a rod-shaped morphology."
+        ],
+        "economic_medical_importance": [
+          "Salmonella enteritidis is economically significant as it can contaminate food products, leading to widespread outbreaks of gastroenteritis.",
+          "In terms of medical importance, it is one of the main causes of bacterial food poisoning worldwide."
+        ],
+        "disease_caused": "Salmonella enteritidis causes salmonellosis, a gastrointestinal infection characterized by symptoms such as diarrhea, abdominal pain, fever, and vomiting. In severe cases, it can result in dehydration and complications like bloodstream infections and reactive arthritis.",
+        "host_name": "Humans, as well as animals (e.g., poultry, reptiles), can be hosts to Salmonella enteritidis.",
+        "mode_of_transmission": "The bacteria are typically transmitted through consumption of contaminated food or water, especially undercooked poultry, eggs, or unpasteurized milk."
+      },
+      {
+        "name": "Salmonella typhimurium",
+        "image": "Salmonella typhimurium.png",
+        "description": "Salmonella typhimurium is a gram-negative bacterium belonging to the Salmonella genus. It is another important cause of foodborne illnesses.",
+        "features": [
+          "Salmonella typhimurium is motile and possesses multiple flagella, allowing it to move actively.",
+          "It is facultative anaerobic and exhibits a rod-shaped morphology."
+        ],
+        "economic_medical_importance": [
+          "Salmonella typhimurium is of economic significance due to its ability to contaminate various food products, leading to outbreaks and recalls.",
+          "Medically, it is a common cause of bacterial gastroenteritis globally, contributing to a considerable burden of morbidity and mortality.",
+          "In Nigeria, it is reported that there is a high prevalence of Salmonella typhi in selected beef in Abuja. Beef, therefore, may represent a large reservoir for antimicrobial resistant S. typhi. (Aboh et al., 2023)."
+        ],
+        "disease_caused": "Salmonella typhimurium causes a broad spectrum of diseases, including self-limiting gastroenteritis as well as more severe invasive infections. The symptoms typically include diarrhea, abdominal cramps, fever, and sometimes vomiting.",
+        "host_name": "Humans and animals, particularly livestock and rodents, can act as hosts for Salmonella typhimurium.",
+        "mode_of_transmission": "The bacterium is mainly transmitted through the consumption of contaminated food (e.g., poultry, eggs, raw dairy products) or through direct contact with infected animals or their feces."
+      },
+    {
+        "name": "Serratia",
+        "image": "Serratia.png",
+        "description": "Serratia is a genus of gram-negative bacteria that includes various species, such as Serratia marcescens. It is often found in environmental habitats like soil and water.",
+        "features": [
+        "Serratia bacteria are motile, possess peritrichous flagella, and are facultative anaerobes.",
+        "They typically have a rod-shaped morphology and can produce a distinctive red pigment called prodigiosin."
+        ],
+        "economic_medical_importance": [
+        "Some species of Serratia, particularly Serratia marcescens, can cause opportunistic infections in healthcare settings, leading to outbreaks.",
+        "It is known for its ability to form biofilms on medical devices, making it more challenging to treat.",
+        "In Nigeria, it occurs in locally prepared soy-milk beverage sold within Abakaliki (Okoroafor et al., 2023)."
+        ],
+        "disease_caused": "Serratia infections can manifest as urinary tract infections, respiratory tract infections (especially in individuals with compromised respiratory systems), wound infections, bloodstream infections, and even meningitis. It can also be associated with nosocomial outbreaks.",
+        "host_name": "Serratia can colonize various environmental niches and has been found in hospitals, nursing homes, and other healthcare settings.",
+        "mode_of_transmission": "The bacterium can be transmitted through direct contact with contaminated surfaces, healthcare equipment, or hands of healthcare workers."
+    },
+    {
+        "name": "Shigella",
+        "image": "Shigella.png",
+        "description": "Shigella is a genus of gram-negative bacteria known for causing infections primarily affecting the gastrointestinal system.",
+        "features": [
+        "Shigella bacteria are nonmotile, lack flagella, and are facultative anaerobes.",
+        "They have a rod-shaped morphology and are typically non-lactose fermenters."
+        ],
+        "economic_medical_importance": [
+        "Shigella is a significant cause of foodborne illnesses and is responsible for a substantial global burden of diarrheal diseases, especially in developing countries with inadequate sanitation and hygiene practices.",
+        "In Nigeria, it occurs in locally prepared soy-milk beverage sold within Abakaliki (Okoroafor et al., 2023). It is also found in clay, metal, and plastic containers of water stored for more than 21 days (Nnagbo et al., 2023)."
+        ],
+        "disease_caused": "Shigella infections result in shigellosis, a gastrointestinal infection characterized by watery or bloody diarrhea, abdominal cramps, fever, and sometimes vomiting. In severe cases, it can lead to complications like dehydration and bloodstream infections.",
+        "host_name": "Humans",
+        "mode_of_transmission": "Shigella primarily infects humans and can be transmitted through the fecal-oral route. It spreads through the ingestion of contaminated food, water, or direct contact with infected individuals and their feces."
+    },
+    {
+        "name": "Staphylococcus sp",
+        "image": "Staphylococcus_sp.png",
+        "description": "Staphylococcus sp is a group of spherical, Gram-positive bacteria commonly found on the skin and mucous membranes of humans and animals.",
+        "features": [
+        "These bacteria are facultative anaerobes and are arranged in grape-like clusters. They are non-motile, non-spore forming, and often appear as creamy, white colonies on agar plates."
+        ],
+        "economic_medical_importance": [
+        "Staphylococcus sp can cause a wide range of infections in humans, including skin and soft tissue infections, wound infections, pneumonia, and bloodstream infections.",
+        "Some strains are also resistant to multiple antibiotics, making them challenging to treat, which can have significant medical and economic implications.",
+        "In Nigeria, it is found in clay, metal, and plastic containers of water stored for more than 21 days (Nnagbo et al., 2023). It also has a bioremediative capability for polluted environments (Oladipo et al., 2023). However, it was found present in microorganisms that spoil avocado pear fruits (Kolade et al., 2023)."
+        ],
+        "disease_caused": "Staphylococcus aureus, a species within the Staphylococcus genus, is particularly known for causing various infections, such as Staphylococcal skin infections, cellulitis, abscesses, and even life-threatening conditions like sepsis and toxic shock syndrome.",
+        "host_name": "Staphylococcus sp is part of the normal human flora and can be found on the skin and in the nasal passages of many individuals.",
+        "mode_of_transmission": "It can spread through direct contact with infected individuals, contaminated surfaces, or through respiratory droplets."
+    },
+    {
+        "name": "Stenotrophomonas maltophi-lia",
+        "image": "Stenotrophomonas_maltophilia.png",
+        "description": "Stenotrophomonas maltophilia is a gram-negative bacterium known for its opportunistic pathogenicity and resistance to multiple antibiotics.",
+        "features": [
+        "These bacteria are aerobic, non-fermentative, and motile with multiple polar flagella.",
+        "They possess intrinsic resistance to many antibiotics, making treatment challenging in some cases."
+        ],
+        "economic_medical_importance": [
+        "Stenotrophomonas maltophilia is an emerging opportunistic pathogen that can cause infections in immunocompromised individuals, such as those with cystic fibrosis, cancer, or undergoing prolonged hospital stays.",
+        "It is associated with healthcare-associated and nosocomial infections, including respiratory tract infections, bloodstream infections, urinary tract infections, and wound infections.",
+        "In Nigeria, it recently became virulent and a threat to immunocompromised individuals (Anunobi et al., 2023)."
+        ],
+        "disease_caused": "Stenotrophomonas maltophilia infections can range from mild to severe, and the clinical manifestations depend on the site of infection. It can cause pneumonia, bloodstream infections (bacteremia), urinary tract infections (UTIs), and soft tissue infections.",
+        "host_name": "Stenotrophomonas maltophilia can be found in soil, water, and various clinical settings.",
+        "mode_of_transmission": "Transmission usually occurs through direct contact with contaminated surfaces or through invasive medical procedures."
+    },
+      {
+          "name": "Streptococcus sp",
+          "image": "Streptococcus_sp.png",
+          "description": "Streptococcus sp is a diverse group of Gram-positive cocci bacteria that are often arranged in chains or pairs. These bacteria can be commonly found on the skin, respiratory tract, and gastrointestinal tract.",
+          "features": [
+            "Streptococcus sp are facultative anaerobes that can cause a broad spectrum of diseases.",
+            "They are catalase-negative and may be classified based on their hemolytic properties (i.e., alpha-hemolytic, beta-hemolytic, or gamma-hemolytic)."
+          ],
+          "economic_medical_importance": [
+            "Streptococcus sp can cause various infections in humans, ranging from mild to severe.",
+            "Streptococcus pyogenes (Group A Streptococcus) is responsible for conditions like strep throat, skin infections, scarlet fever, and invasive infections like cellulitis, necrotizing fasciitis, and streptococcal toxic shock syndrome.",
+            "Different species and strains of Streptococcus can cause a wide range of diseases. Some notable examples include Streptococcus pneumoniae causing pneumonia and meningitis, and Streptococcus mutans contributing to dental caries."
+          ],
+          "disease_caused": "Streptococcus sp can cause a broad spectrum of diseases, ranging from mild to severe. Streptococcus pyogenes (Group A Streptococcus) is responsible for conditions like strep throat, skin infections, scarlet fever, and invasive infections like cellulitis, necrotizing fasciitis, and streptococcal toxic shock syndrome.",
+          "host_name": "Streptococcus sp can normally colonize various body sites in humans, including the respiratory tract, skin, and gastrointestinal tract.",
+          "mode_of_transmission": "Transmission occurs through direct contact with respiratory droplets, contaminated surfaces, or through food and drinks contaminated with the bacteria."
+        },
+        {
+          "name": "Vibrio cholera",
+          "image": "Vibrio_cholera.png",
+          "description": "Vibrio cholera is a Gram-negative, curved rod-shaped bacterium known for causing cholera, a severe diarrheal disease.",
+          "features": [
+            "Vibrio cholera is a facultative anaerobe and possesses a single polar flagellum that aids in motility.",
+            "It produces cholera toxin, which is responsible for the clinical manifestations of the disease."
+          ],
+          "economic_medical_importance": [
+            "Vibrio cholera causes cholera, a disease that can lead to severe dehydration and even death if left untreated. Cholera has significant economic implications, particularly in regions with poor sanitation and limited access to clean water.",
+            "In Nigeria, it is reported to show multiple antibiotic resistance to some antibiotics (Nyandjou et al., 2023). It also contaminates carrots (Akosile et al., 2023)."
+          ],
+          "disease_caused": "Cholera is characterized by profuse watery diarrhea, vomiting, and dehydration. In severe cases, it can lead to rapid and life-threatening dehydration, electrolyte imbalance, and even shock.",
+          "host_name": "Humans",
+          "mode_of_transmission": "It can be transmitted through the consumption of contaminated water or food, especially seafood that has been harvested from contaminated waters."
+        },
+        {
+          "name": "Vibrio spp",
+          "image": "Vibrio_spp.png",
+          "description": "Vibrio spp is a genus of Gram-negative, curved or straight rod-shaped bacteria commonly found in marine and estuarine environments.",
+          "features": [
+            "Vibrio spp are facultative anaerobes and motile by means of a single polar or lateral flagellum.",
+            "They can ferment carbohydrates and produce various extracellular enzymes."
+          ],
+          "economic_medical_importance": [
+            "Vibrio parahaemolyticus can cause gastroenteritis from consuming contaminated seafood, leading to economic losses in the seafood industry.",
+            "In Nigeria, it is reported to show multiple antibiotic resistance to some antibiotics (Nyandjou et al., 2023)."
+          ],
+          "disease_caused": "Different species of Vibrio can cause various diseases. For example, Vibrio vulnificus can cause severe wound infections and septicemia, while Vibrio parahaemolyticus can cause gastroenteritis.",
+          "host_name": "Vibrio spp are typically associated with aquatic environments.",
+          "mode_of_transmission": "Transmission to humans can occur through the consumption of contaminated shellfish or seafood, particularly if improperly cooked or handled."
+        },
+        {
+          "name": "Yersinia enterocolitica",
+          "image": "Yersinia enterocolitica.png",
+          "description": "Yersinia enterocolitica is a Gram-negative, rod-shaped bacterium belonging to the Yersinia genus.",
+          "features": [
+            "These bacteria are facultative anaerobes and are motile at temperatures below normal body temperature.",
+            "They can produce several virulence factors, such as adhesins and toxins."
+          ],
+          "economic_medical_importance": [
+            "Yersinia enterocolitica is a significant cause of foodborne illness, particularly in colder regions.",
+            "It can lead to economic losses in the food industry and cause medical implications due to its ability to cause gastroenteritis in humans.",
+            "In Nigeria,"
+          ],
+          "disease_caused": "Yersinia enterocolitica infection can cause enterocolitis, characterized by symptoms such as abdominal pain, diarrhea (sometimes bloody), fever, and mesenteric lymphadenitis. In severe cases, it can lead to complications like reactive arthritis and bloodstream infections.",
+          "host_name": "Yersinia enterocolitica can be found in various animals, including pigs, rodents, and birds.",
+          "mode_of_transmission": "It can be transmitted to humans through the consumption of contaminated food, particularly raw or undercooked pork products, unpasteurized milk, or contaminated water. Direct contact with infected animals can also be a mode of transmission."
+        }
+  ]
+  
